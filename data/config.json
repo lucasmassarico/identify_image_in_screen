@@ -1,0 +1,53 @@
+{
+  "app": {
+    "cpu_budget_percent": 50,
+    "ram_budget_mb": 512,
+    "log_level": "INFO",
+    "last_selected_process": null,
+    "last_selected_window_regex": null
+  },
+  "rules": [
+    {
+      "id": "rule-1",
+      "name": "Sample Rule",
+      "enabled": true,
+      "match_mode": "any",
+      "fps_target": 8,
+      "debounce_seconds": 2.0,
+      "anti_spam": {
+        "max_per_minute": 10
+      },
+      "queue_priority": 10,
+      "process_matcher": {
+        "exe_name_contains": "League",
+        "window_title_regex": "League.*Game"
+      },
+      "templates": [
+        {
+          "id": "tp2",
+          "name": "infernal",
+          "image_path": "C:/Users/Niih/Documents/Projetos/identify_image_in_screen/templates/cloud_dragon.png",
+          "roi": {
+            "x": 1724,
+            "y": 79,
+            "w": 196,
+            "h": 385
+          },
+          "method": "TM_CCOEFF_NORMED",
+          "threshold": 0.8,
+          "multi_scale": false,
+          "scales": [
+            1.0
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": "shortcut",
+          "combo": "f12",
+          "repeat": 1
+        }
+      ]
+    }
+  ]
+}
